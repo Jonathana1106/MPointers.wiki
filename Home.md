@@ -6,7 +6,7 @@
 
 ### Curso: CE-2103 Algoritmos y Estructura de Datos II
 
-[[file:///C:/Users/jonat/OneDrive/Im%C3%A1genes/TEC/TEC.png]]
+![TEC](file:///C:/Users/jonat/OneDrive/Imagenes/TEC/TEC.png)
 
 ### Proyecto
 MPointers
