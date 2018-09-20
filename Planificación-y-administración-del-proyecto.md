@@ -34,6 +34,11 @@ Implementar BubbleSort.
 
 Implementar Insertion Sort
 
+### ➔ Historias de usuario
+
+![](https://github.com/Jonathana1196/MPointers/blob/master/Sources/user%20stories.png)
+
+![](https://github.com/Jonathana1196/MPointers/blob/master/Sources/user%20stories1.png)
 
 ### ➔ Distribución de historias de usuario por criticalidad
 
