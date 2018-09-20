@@ -1,7 +1,7 @@
 # **Instituto Tecnológico de Costa Rica**
 
 ### Área Académica de Ingeniería en Computadores
-
+![](https://github.com/Jonathana1196/MPointers/blob/master/Sources/certificado_randall.png)
 ### Programa de Licenciatura en Ingeniería en Computadores
 
 ### Curso: CE-2103 Algoritmos y Estructura de Datos II
