@@ -42,6 +42,8 @@ Implementar Insertion Sort
 
 ### ➔ Distribución de historias de usuario por criticalidad
 
+![](https://github.com/Jonathana1196/MPointers/blob/master/Sources/secuencias.png)
+
 ### ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
 
 ### ➔ Descomposición de cada user story en tareas.
