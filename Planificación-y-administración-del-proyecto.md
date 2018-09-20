@@ -46,36 +46,13 @@ Implementar Insertion Sort
 
 ### ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
 
+1era iteración o minimal sistem spam se realiza para ralizar una version beta, seguidamente del minimal sistem spam se procede la segunda iteración para una obtimización del programa, finalmente se realiza la primera iteración para corregir erres menores en la funcionalidad del programa. A continuación se muestra un esquema del plan de iteraciones:
+
+
+
+![](https://github.com/Jonathana1196/MPointers/blob/master/Sources/iteraciones.png)
+
 ### ➔ Descomposición de cada user story en tareas.
 
-
-**MPointer**
-
-Almacenar memoria
-
-Almacenar memoria
-
-Destructor
-
-**Operador**   
-             
-Sobrecargar
-
-Verificar operandos
-
-Obtener
-
-**MPointerGC**
-
-Instanciar
-GenerarID
-
-**Ordenamientos**
-
-QuickSort
-
-BubbleSort
-
-InsertionSort
 
 ### ➔ Asignación de tareas a cada miembro del equipo.
