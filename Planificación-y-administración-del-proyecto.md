@@ -1,10 +1,13 @@
 ### ➔ Lista de features e historias de usuario identificados de la especificación
 
-Features
+**Features**
 
 MPointer
+
 Operador
+
 MPointerGC
+
 Ordenamientos
 
 ### ➔ Distribución de historias de usuario por criticalidad
@@ -14,23 +17,33 @@ Ordenamientos
 ### ➔ Descomposición de cada user story en tareas.
 
 
-MPointer
+**MPointer**
+
 Almacenar memoria
+
 Almacenar memoria
+
 Destructor
 
-Operador                
+**Operador**   
+             
 Sobrecargar
+
 Verificar operandos
+
 Obtener
 
-MPointerGC
+**MPointerGC**
+
 Instanciar
 GenerarID
 
-Ordenamientos
+**Ordenamientos**
+
 QuickSort
+
 BubbleSort
+
 InsertionSort
 
 ### ➔ Asignación de tareas a cada miembro del equipo.
