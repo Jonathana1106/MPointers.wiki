@@ -2,13 +2,23 @@
 
 **Features**
 
-MPointer
+Reservar la memoria de MPointer.
+Reservar la memoria del tipo de dato asignado a Mpointer.
+Almacenar el dato.
+Sobrecargar el operador “*”.
+Verificar el tipo de operandos con el operador “=”.
+Si ambos son MPointer, copiar el puntero y el id de MPointer dentro del GC.
+Verificar si el tipo del operando es el mismo a lo interno del MPointer.
+Obtener valor guardado con el operador “&”.
+Liberar memoria con destructor de MPointer.
+Inicializar la clase singleton MPointer.
+Guardar la dirección de memoria de la instancia de MPointer en MPointerGC.
+Dar un ID autogenerado a MPointer.
+Indicar cuándo la referencia a sido destruida a MPointerGC.
+Implementar QuickSort.
+Implementar BubbleSort.
+Implementar Insertion Sort
 
-Operador
-
-MPointerGC
-
-Ordenamientos
 
 ### ➔ Distribución de historias de usuario por criticalidad
 
