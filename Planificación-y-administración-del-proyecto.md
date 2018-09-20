@@ -138,7 +138,8 @@ ASIGNACION DE TAREAS A CADA MIEMBRO
 
 -Greivin Salas:
 
-Tareas: Copiar el valor del primer MPointer al segundo MPointer.
+Tareas: 
+    Copiar el valor del primer MPointer al segundo MPointer.
 
     Copiar el valor del ID del primer MPointer a la clase GC.
 
@@ -148,21 +149,22 @@ Tareas: Copiar el valor del primer MPointer al segundo MPointer.
 
     Comparar los tipos obtenidos del MPointer y el operando
 
-Obtener la dirección de memoria del MPointer.
+    Obtener la dirección de memoria del MPointer.
 
-Almacenar la dirección de memoria del MPointer en un nodo del MPointerGC.
+    Almacenar la dirección de memoria del MPointer en un nodo del MPointerGC.
 
-Crear un ID.
+    Crear un ID.
 
-Asignar un ID al MPointer.
+    Asignar un ID al MPointer.
 
 -Elías Arce:
 
-Tareas: Reservar la memoria de la clase de MPointer
+Tareas: 
+    Reservar la memoria de la clase de MPointer
 
-Tomar el dato que se desea asignar al valor genérico del objeto MPointer y reservar la memoria.
+    Tomar el dato que se desea asignar al valor genérico del objeto MPointer y reservar la memoria.
 
-Almacenar el valor asignado al MPointer en el espacio reservado.
+    Almacenar el valor asignado al MPointer en el espacio reservado.
 
     Liberar la memoria utilizada por el MPointer al utilizar el destructor.
 
@@ -170,19 +172,20 @@ Almacenar el valor asignado al MPointer en el espacio reservado.
 
     Verificar que no hay más MPointer en el GC.
 
-Informar cuándo está vacío y destruido el MPointerGC.
+    Informar cuándo está vacío y destruido el MPointerGC.
 
 -Jonathan Guzmán:
 
-Tareas: Sobrecargar el operador “*”.
+Tareas: 
+    Sobrecargar el operador “*”.
 
-Usar el operador * para almacenar un valor.
+    Usar el operador * para almacenar un valor.
 
-Sobrecargar el operador “=”.
+    Sobrecargar el operador “=”.
 
     Verificar el tipo de los operandos que están siendo igualados.
 
-     Devolver el valor interno del MPointer con el andpersand.
+    Devolver el valor interno del MPointer con el andpersand.
 
     Implementar QuickSort
 
