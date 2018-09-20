@@ -129,13 +129,7 @@ Tarea: Implementar Insertion Sort
 
 
 
-
-
-
-
-------------------------------------------------------------
-ASIGNACION DE TAREAS A CADA MIEMBRO 
-
+### ➔ Asignación de tareas a cada miembro del equipo.
 -Greivin Salas:
 
 Tareas: 
@@ -193,5 +187,3 @@ Tareas:
 
     Implementar Insertion Sort
 
-
-### ➔ Asignación de tareas a cada miembro del equipo.
