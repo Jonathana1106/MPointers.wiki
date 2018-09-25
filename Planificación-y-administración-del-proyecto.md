@@ -152,6 +152,7 @@ Tarea: Implementar Insertion Sort
 -Greivin Salas:
 
 Tareas: 
+
     Copiar el valor del primer MPointer al segundo MPointer.
 
     Copiar el valor del ID del primer MPointer a la clase GC.
@@ -173,6 +174,7 @@ Tareas:
 -Elías Arce:
 
 Tareas: 
+
     Reservar la memoria de la clase de MPointer
 
     Tomar el dato que se desea asignar al valor genérico del objeto MPointer y reservar la memoria.
@@ -189,7 +191,8 @@ Tareas:
 
 -Jonathan Guzmán:
 
-Tareas: 
+Tareas:
+ 
     Sobrecargar el operador “*”.
 
     Usar el operador * para almacenar un valor.
