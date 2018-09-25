@@ -59,21 +59,17 @@ Dar un ID autogenerado a MPointer.
 
 ![](https://github.com/Jonathana1196/MPointers/blob/master/Sources/user%20stories1.png)
 
-agregar
+![UserStory](https://github.com/Jonathana1196/MPointers/blob/master/Sources/user%20story.png)
 
 ### ➔ Distribución de historias de usuario por criticalidad
 
-eliminar
-
-![](https://github.com/Jonathana1196/MPointers/blob/master/Sources/secuencias.png)
+![Criticalidad](https://github.com/Jonathana1196/MPointers/blob/master/Sources/diagrama%20de%20criticalidad.png)
 
 ### ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
 
 1era iteración o minimal sistem spam se realiza para ralizar una version beta, seguidamente del minimal sistem spam se procede la segunda iteración para una obtimización del programa, finalmente se realiza la primera iteración para corregir erres menores en la funcionalidad del programa. A continuación se muestra un esquema del plan de iteraciones:
 
-
-eliminar 
-![](https://github.com/Jonathana1196/MPointers/blob/master/Sources/iteraciones.png)
+![Iteraciones](https://github.com/Jonathana1196/MPointers/blob/master/Sources/Plan%20de%20iteraciones.png)
 
 ### ➔ Descomposición de cada user story en tareas.
 
