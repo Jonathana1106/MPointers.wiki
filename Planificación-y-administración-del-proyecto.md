@@ -44,13 +44,13 @@ Dar un ID autogenerado a MPointer.
 
 -Crear un puntero.
 
--Enviar mensaje.
+-Solicitar memoria el servidor.
 
 -Encontrar espacio en el heap.
 
 -Asignar un valor a MPointer. 
 
--Enviar mensaje para que el servidor guarde el valor en memoria.
+-Guardar el valor en memoria del servidor.
 
 
 ### ➔ Historias de usuario
