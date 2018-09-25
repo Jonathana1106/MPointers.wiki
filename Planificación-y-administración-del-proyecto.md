@@ -55,21 +55,21 @@ Dar un ID autogenerado a MPointer.
 
 ### ➔ Historias de usuario
 
-![](https://github.com/Jonathana1196/MPointers/blob/master/Sources/user%20stories.png)
+![userStories](https://github.com/Jonathana1196/MPointers/blob/master/Sources/userStories.png)
 
-![](https://github.com/Jonathana1196/MPointers/blob/master/Sources/user%20stories1.png)
+![userStoriesI](https://github.com/Jonathana1196/MPointers/blob/master/Sources/userStoriesI.png)
 
-![UserStory](https://github.com/Jonathana1196/MPointers/blob/master/Sources/user%20story.png)
+![userStoriesII](https://github.com/Jonathana1196/MPointers/blob/master/Sources/userStoriesII.png)
 
 ### ➔ Distribución de historias de usuario por criticalidad
 
-![Criticalidad](https://github.com/Jonathana1196/MPointers/blob/master/Sources/diagrama%20de%20criticalidad.png)
+![criticalidad](https://github.com/Jonathana1196/MPointers/blob/master/Sources/criticalidad.png)
 
 ### ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
 
 1era iteración o minimal sistem spam se realiza para ralizar una version beta, seguidamente del minimal sistem spam se procede la segunda iteración para una obtimización del programa, finalmente se realiza la primera iteración para corregir erres menores en la funcionalidad del programa. A continuación se muestra un esquema del plan de iteraciones:
 
-![Iteraciones](https://github.com/Jonathana1196/MPointers/blob/master/Sources/Plan%20de%20iteraciones.png)
+![iteraciones](https://github.com/Jonathana1196/MPointers/blob/master/Sources/iteraciones.png)
 
 ### ➔ Descomposición de cada user story en tareas.
 
