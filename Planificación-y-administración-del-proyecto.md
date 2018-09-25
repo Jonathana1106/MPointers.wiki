@@ -1,6 +1,6 @@
 ### ➔ Lista de features e historias de usuario identificados de la especificación
 
-**Features**
+**Features** **Primera Iteración**
 
 Reservar la memoria de MPointer.
 
@@ -33,6 +33,25 @@ Dar un ID autogenerado a MPointer.
 -Implementar BubbleSort.
 
 -Implementar Insertion Sort
+
+**Features** **Segunda Iteración**
+
+-Iniciar server.
+
+-Reservar memoria.
+
+-Llamar a MPointerInit.
+
+-Crear un puntero.
+
+-Enviar mensaje.
+
+-Encontrar espacio en el heap.
+
+-Asignar un valor a MPointer. 
+
+-Enviar mensaje para que el servidor guarde el valor en memoria.
+
 
 ### ➔ Historias de usuario
 
