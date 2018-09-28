@@ -157,11 +157,11 @@ Tareas:
 
     Copiar el valor del ID del primer MPointer a la clase GC.
 
-    Verificar el tipo interno del MPointer
+    Verificar el tipo interno del MPointer.
 
-    Verificar el tipo del operando
+    Verificar el tipo del operando.
 
-    Comparar los tipos obtenidos del MPointer y el operando
+    Comparar los tipos obtenidos del MPointer y el operando.
 
     Obtener la dirección de memoria del MPointer.
 
@@ -171,11 +171,12 @@ Tareas:
 
     Asignar un ID al MPointer.
 
+
 -Elías Arce:
 
 Tareas: 
 
-    Reservar la memoria de la clase de MPointer
+    Reservar la memoria de la clase de MPointer.
 
     Tomar el dato que se desea asignar al valor genérico del objeto MPointer y reservar la memoria.
 
@@ -203,9 +204,17 @@ Tareas:
 
     Devolver el valor interno del MPointer con el andpersand.
 
-    Implementar QuickSort
+    Implementar QuickSort.
 
-    Implementar BubbleSort
+    Implementar BubbleSort.
 
-    Implementar Insertion Sort
+    Implementar Insertion Sort.
+    
+    Hacer malloc en el server y guardar la referencias.
+
+    Enviar ID donde se almacena internamente el MPointer.
+
+    Buscar en el mapa de memoria el ID indicado y guardar el valor.
+
+
 
