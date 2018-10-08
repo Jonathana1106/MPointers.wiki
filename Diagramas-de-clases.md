@@ -1,1 +1,1 @@
-![Diagrama de Clases](https://github.com/Jonathana1196/MPointers/blob/master/Sources/classDriagram.jpeg)
+![classDiagram](https://github.com/Jonathana1196/MPointers/blob/master/Sources/classDiagram.jpeg)
