@@ -20,7 +20,7 @@ Greivin Josué Salas Oconitrillo 2017205471
 
  
 ### Profesor:
-Ing. Pedro Gutierrez García, M.SI
+Ing. Pedro Gutiérrez García, M.SI
  
 
 ### Fecha: Cartago, CR, septiembre 21, 2018
