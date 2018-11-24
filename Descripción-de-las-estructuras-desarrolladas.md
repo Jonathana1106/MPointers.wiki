@@ -1,6 +1,6 @@
 **Listas enlazadas:** es una estructura de datos en la que cada elemento apunta al siguiente y/o al anterior (dependiendo si es enlazada simple o doble), de este modo, teniendo la referencia del principio de la lista podemos acceder a todos los elementos de esta. En la lista de doblemente enlazada, cada nodo tiene un enlace a su nodo anterior y al nodo siguiente. Entonces, podemos avanzar usando el siguiente campo y podemos regresar usando el campo anterior. Cada nodo en una lista de doble enlace contiene tres campos y se muestran en la siguiente figura.
 
-![DLL](http://btechsmartclass.com/DS/images/DLL%20Example.png)
+![DLL](http://btechsmartclass.com/data_structures/ds_images/Linked_List_Example.png)
 
 **QuickSort:** Es un algoritmo de ordenamiento en el que se emplea el método divide y vencerás.
 Consiste en elegir un elemento de la lista de elementos a ordenar, al que llamaremos pivote. Resituar los demás elementos de la lista a cada lado del pivote, de manera que a un lado queden todos los menores que él, y al otro los mayores. Los elementos iguales al pivote pueden ser colocados tanto a su derecha como a su izquierda, dependiendo de la implementación deseada. En este momento, el pivote ocupa exactamente el lugar que le corresponderá en la lista ordenada. La lista queda separada en dos sublistas, una formada por los elementos a la izquierda del pivote, y otra por los elementos a su derecha.
